@@ -1,0 +1,2 @@
+The previous chapter described how the enchanted pruner works. But that's not all. In addition to works without enchants like regular shears, it can be used to cut off instantly all leaves on the tree
+    
