@@ -1,0 +1,4 @@
+Allows you to set color on leaves and plants. If it has an enchant Silk Touch, can be used on a tree trunk to change the color of the entire crown at once. If it has an enchant Channeling it will only change the color of the leaves, and with pressing the button responsible for crouching will only change the color of the vines. To set color on the tool, you need to create Dyeing Station and use one of Dyes (include vanilla Dyes) with Water Bucket. The tool loses dye with each use, and can be refilled in Dyeing Station using a dye. It is also possible to apply the Infinity Enchantment, which will stop the dye from losing.
+    
+    
+    
