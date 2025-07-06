@@ -1,0 +1,3 @@
+The mod introduces the possibility of using vanilla and Dyeing Bone Meal on some plants that did not have this function in vanilla. The latter can be used on a mod plants to grow up in the color of this bone meal. The plants you can now use bone meal on: Cactus, Sugar cane, Water Lily, Vines, Little Flowers except Wither Rose. And many from complementary mods. It is also possible to use it on Podzol, Mycelium and Soul Sand blocks.
+    
+    
