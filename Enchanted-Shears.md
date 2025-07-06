@@ -1,0 +1,2 @@
+Mod allows you to apply Silk Touch and Channeling on vanilla shears. Thanks to the first enchant, you can change the vanilla leaves into mod and vice versa. Additionally, with the second enchant you can extract Ender Eye from vanilla and mod End Portal Frame which will disable the portal.
+    
