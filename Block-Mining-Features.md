@@ -1,2 +1,4 @@
-The previous chapter described how the enchanted pruner works. But that's not all. In addition to works without enchants like regular shears, it can be used to cut off instantly all leaves on the tree
+The previous chapter described how the enchanted pruner works. But that's not all. In addition to works without enchants like regular shears, it can be used to cut off instantly all leaves on the tree (both vanilla and modded) or warts on Huge Fungus. Just use it on the trunk as you would when changing leaves. Standard loot (saplings, sticks, apples) with a vanilla frequency will drop from the destroyed blocks. And since you can cut off the leaves, the mod also allows you to cut down all the logs at once. To make this possible, you need to get an axe with an enchantment Silk Touch and normally start mining logs. The cutting time depends on the number of logs, that the tree has.
+    
+    
     
