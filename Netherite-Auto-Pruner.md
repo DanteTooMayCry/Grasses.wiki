@@ -1,0 +1,2 @@
+This is an improved version of Diamond Auto Pruner. It has the same capabilities. In one case, however, it has an individual function - when a craftable End Portal Frame is placed and tool has Silk Touch and Channeling enchants you can break frame. This action will disable the portal.
+    
