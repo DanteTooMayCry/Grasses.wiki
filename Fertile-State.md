@@ -1,0 +1,3 @@
+Mod plants, blocks and slabs of grass, mycelium, podzol and nylium have a new state - FERTILE. By default the block has this state set to TRUE and it can be changed by using shears or pruner without the Silk Touch enchant. Changing the state to FALSE on plants causes them to be unable to grow, including by using meal on them, and on the remaining blocks that they cannot spread. Using bonemeal while in the FALSE state will switch it back to the TRUE state. If the mod Jade is installed, it will show information about the current state.
+    
+    
